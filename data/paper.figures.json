@@ -1,0 +1,205 @@
+[
+  {
+    "id": "#/pictures/5",
+    "page": 11,
+    "section": "Treatments to slow Alzheimer's disease",
+    "caption": "",
+    "description": "This is a horizontal bar chart showing Alzheimer’s disease treatments by stage and mechanism of action. It lists treatments by year, with bars indicating which symptoms each targets: cognition/function (orange), behavior (green), mood (gray), or slow disease progression (purple). Stages are: Asymptomatic/Subtle Cognitive Change (Stages 0–2), Mild Cognitive Impairment (Stage 3), Mild Dementia (Stage 4), Moderate Dementia (Stage 5), Severe Dementia (Stage 6).\n\nVisible years and drugs: 1996 Donepezil; 2000 Rivotastigmine; 2001 Galantamine; 2003 Memantine; 2014 Memantine+Donepezil; 2020 Suvorexant; 2023 Lecanemab; 2023 Brexipirazole; 2024 Donanemab.\n\nMain trend: Treatments evolved from symptom-targeting (cognition, mood, behavior) to slowing disease progression (e.g., Lecanemab, Donanemab), with newer drugs targeting later stages."
+  },
+  {
+    "id": "#/pictures/7",
+    "page": 15,
+    "section": "Genetics",
+    "caption": "Figure 2 Factors that may impact risk of cognitive decline and dementia. *See \"Social Determinants of Health\" in this section for more",
+    "description": "This is a categorized diagram showing factors that may impact risk of cognitive decline and dementia. It divides factors into two groups: Non-Modifiable Risk Factors (top row) and Modifiable Risk Factors (bottom row). Non-Modifiable includes Age, Genes, and Family history. Modifiable includes Traumatic brain injury, Smoking, Diet, Physical activity, Education, Cognitive/Social engagement, Hypertension, Cardiovascular health, Sleep, Sensory loss, Diabetes, and Air pollution. A note states: “Social determinants of health may impact some or all of these factors.” The chart does not contain any numbers, percentages, or years. The main takeaway is that while some risk factors (like age, genes, family history) cannot be changed, many others (like diet, physical activity, education, and health conditions) can be modified to reduce dementia risk. The diagram emphasizes that social determinants of health can influence these modifiable factors."
+  },
+  {
+    "id": "#/pictures/9",
+    "page": 22,
+    "section": "3.2 Prevalence of Alzheimer's and other dementias in the United States",
+    "caption": "Figure 3 Number and ages of people 65 or older with Alzheimer's dementia, 2025. Percentages do not total 100 due to rounding. The denominator for each percentage is the total number of people with Alzheimer's dementia in the U.S. in 2025: 7.2 million. Created from data from Rajan et al. A2,293",
+    "description": "This is a pie chart showing the number and ages of U.S. adults 65 or older with Alzheimer’s dementia in 2025, totaling 7.2 million. The chart is divided into three age groups:  \n- 65–74 years: 1.9 million (26.3%)  \n- 75–84 years: 2.8 million (39.0%)  \n- 85+ years: 2.5 million (34.8%)  \n\nThe largest segment is 75–84 years (39.0%), followed by 85+ years (34.8%), and the smallest is 65–74 years (26.3%). Percentages do not sum to 100% due to rounding. The chart’s main takeaway is that the majority of Alzheimer’s cases in this age group occur in those 75–84 and 85+ years, with the 75–84 group being the most affected."
+  },
+  {
+    "id": "#/pictures/10",
+    "page": 22,
+    "section": "3.2 Prevalence of Alzheimer's and other dementias in the United States",
+    "caption": "Figure 4 Percentage of people with Alzheimer's dementia by age group, 2025. *Percentages do not total 100 due to rounding. The denominator for each percentage is the U.S. Census population projection for the specific age group of interest. Created from data from Rajan et al. A2,293",
+    "description": "This is a vertical bar chart showing the percentage of people with Alzheimer’s dementia by age group in the U.S. for 2025. The y-axis represents percentage (0–40%), and the x-axis lists three age groups: 65–74, 75–84, and 85+. \n\nVisible values:  \n- 65–74: 5.1%  \n- 75–84: 13.2%  \n- 85+: 33.4%  \n\nThe chart shows a clear upward trend: Alzheimer’s prevalence increases with age. The highest percentage (33.4%) is in the 85+ group, followed by 75–84 (13.2%) and 65–74 (5.1%). Percentages do not total 100% due to rounding. The data is based on U.S. Census population projections for each group. The chart is from the 2025 Alzheimer’s Disease Facts and Figures report. \n\nMain takeaway: Alzheimer’s dementia becomes significantly more common with age, especially among those 85 and older."
+  },
+  {
+    "id": "#/pictures/13",
+    "page": 25,
+    "section": "3.4 Estimates of the prevalence of Alzheimer's dementia by state and county",
+    "caption": "Figure 5 Prevalence of Alzheimer's disease in the 50 U.S. states, and the 10 counties with the highest prevalence, 2020.* * Only counties with 10,000 or more residents age 65 or older were included in the ranking. For detailed prevalence data for all U.S. counties, visit https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/alz.13081 and click on the last file in the Supporting Information section. Created from data from Dhana et al. 336",
+    "description": "This is a map of the U.S. showing Alzheimer’s disease prevalence (2020) in counties, color-coded by percentage range (8.8%-12.9%). Only counties with 10,000+ residents aged 65+ are included. Ten counties with highest prevalence are marked with orange circles and numbered 1–10:\n\n1. Miami-Dade County, FL (16.6%)\n2. Baltimore City, MD (16.6%)\n3. Bronx County, NY (16.6%)\n4. Prince George’s County, MD (16.1%)\n5. Hinds County, MS (15.5%)\n6. Orleans Parish, LA (15.4%)\n7. Dougherty County, GA (15.3%)\n8. Orangeburg County, SC (15.2%)\n9. Imperial County, CA (15.0%)\n10. El Paso County, TX (15.0%)\n\nThe main trend: Highest prevalence is in urban and coastal counties, especially in the South and Northeast. The map uses a gradient from light to dark purple for 8.8%-12.9% prevalence, with darker shades indicating higher rates. The data is from Dhana et al. 336, 2020."
+  },
+  {
+    "id": "#/pictures/14",
+    "page": 27,
+    "section": "3.7 Differences between women and men in the prevalence and risk of Alzheimer's and other dementias",
+    "caption": "Figure 6 Estimated lifetime risk for Alzheimer's dementia, by sex, at ages 45 and 65. Created from data from Chene et al. 340",
+    "description": "This is a clustered bar chart showing estimated lifetime risk of Alzheimer’s dementia by sex (Men and Women) at ages 45 and 65. The vertical axis is Percentage, ranging from 0 to 25. The horizontal axis shows two age groups: 45 and 65. Orange bars represent Men; dark purple bars represent Women.\n\nAt age 45: Men have 10.3% risk; Women have 19.5% risk.  \nAt age 65: Men have 11.6% risk; Women have 21.1% risk.\n\nThe main trend is that women have a higher lifetime risk of Alzheimer’s than men at both ages, with the gap widening with age. Risk increases with age for both sexes."
+  },
+  {
+    "id": "#/pictures/16",
+    "page": 30,
+    "section": "3.10 Trends in the prevalence and incidence of Alzheimer's dementia over time",
+    "caption": "Figure 7 Projected number of people age 65 and older (total and by age) in the U.S. population with Alzheimer's dementia, 2020 to 2060. Created from data from Rajan et al. A5,293",
+    "description": "This is a stacked area chart showing projected Alzheimer’s dementia cases among U.S. residents aged 65+ from 2020 to 2060. The vertical axis is in millions of people, and the horizontal axis shows years: 2020, 2030, 2040, 2050, 2060. Three age groups are color-coded: teal for 65–74, orange for 75–84, and dark purple for 85+. \n\nVisible values:  \n- 2020: 6.1 million total  \n- 2030: 8.5 million total  \n- 2040: 11.2 million total  \n- 2050: 12.7 million total  \n- 2060: 13.8 million total  \n\nThe chart shows a steady, accelerating increase in Alzheimer’s cases among older Americans. The 85+ group (dark purple) dominates the total and grows fastest, while the 65–74 group (teal) is the smallest segment. The main takeaway is that Alzheimer’s prevalence among the elderly is projected to rise sharply over the next 40 years, with the 85+ group contributing the most to this growth."
+  },
+  {
+    "id": "#/pictures/18",
+    "page": 33,
+    "section": "4.3 Public health impact of deaths from Alzheimer's disease",
+    "caption": "Figure 8 Deaths due to Alzheimer's and other dementias in the United States in 2020 and 2021 compared with previous years. Data for 2021 are as of February 7, 2022. Created from data from the National Center for Health Statistics. 489",
+    "description": "This is a line chart showing monthly deaths due to Alzheimer’s and other dementias in the U.S. for 2015–2019 average, 2020, and 2021. The vertical axis (y-axis) ranges from 0 to 8,000 deaths, and the horizontal axis (x-axis) shows months from January to December. Three lines represent the data: teal for 2015–2019 average, dark purple for 2020, and orange for 2021. \n\nKey visible labels: \n- “Deaths” on the y-axis.\n- “Month” on the x-axis with abbreviated labels (Jan–Dec).\n- Legend: teal = 2015–2019 Average, dark purple = 2020, orange = 2021.\n\nMain trend: All lines hover around 5,000–6,500 deaths per month. 2020 peaks higher than 2015–2019 average and 2021, then 2021 stays slightly below 2020’s peak. 2021’s line is generally below 2020’s but above the 2015–2019 average. No sharp spikes or drops are visible. The chart is from the 2025 Alzheimer’s Disease Facts and Figures report, with 2021 data as of February 7, 2022."
+  },
+  {
+    "id": "#/pictures/19",
+    "page": 33,
+    "section": "4.3 Public health impact of deaths from Alzheimer's disease",
+    "caption": "Figure 9 Percentage changes in selected causes of death (all ages) between 2000 and 2022. Created from data from the National Center for Health Statistics. 476,492",
+    "description": "This is a bar chart showing percentage changes in selected causes of death (all ages) between 2000 and 2022. The vertical axis represents percentage change, ranging from -80% to +160%. The horizontal axis lists causes of death: Breast cancer, Prostate cancer, Heart disease, Stroke, HIV, and Alzheimer’s disease.\n\nVisible percentages:  \n- Breast cancer: +0.9%  \n- Prostate cancer: +7.4%  \n- Heart disease: -1.1%  \n- Stroke: -1.4%  \n- HIV: -65.9%  \n- Alzheimer’s disease: +142.4%\n\nThe chart shows Alzheimer’s disease had the largest increase (142.4%), while HIV had the largest decrease (-65.9%). Most other causes showed minor or negative changes, except prostate cancer (+7.4%) and breast cancer (+0.9%). The main takeaway: Alzheimer’s disease mortality increased sharply over the 22-year period, while HIV mortality decreased significantly."
+  },
+  {
+    "id": "#/pictures/21",
+    "page": 34,
+    "section": "4.3 Public health impact of deaths from Alzheimer's disease",
+    "caption": "Figure 10 U.S. annual Alzheimer's death rate (per 100,000 people) by year. Created from data from the National Center for Health Statistics. 476",
+    "description": "This is a line chart showing the U.S. annual Alzheimer’s death rate (per 100,000 people) from 2000 to 2022. The vertical axis is labeled “Rate” with values from 0 to 40, and the horizontal axis is “Year.” Data points are marked with years and corresponding rates: 2000 (17.6), 2002 (20.5), 2004 (22.5), 2006 (24.3), 2008 (27.1), 2010 (27.0), 2012 (26.6), 2014 (29.3), 2016 (35.9), 2018 (37.3), 2020 (40.7), 2022 (36.0). The chart shows a general upward trend from 2000 to 2020, peaking at 40.7 in 2020, followed by a slight decline to 36.0 in 2022. The main takeaway is that the Alzheimer’s death rate increased significantly over two decades, with a peak in 2020, then slightly decreased in 2022."
+  },
+  {
+    "id": "#/pictures/23",
+    "page": 39,
+    "section": "5.1.3 Caregiving tasks",
+    "caption": "Figure 11 Proportion of caregivers of people with Alzheimer's or other dementias versus caregivers of other older people who provide help with specific activities of daily living, United States, 2015. Created from data from the National Alliance for Caregiving in partnership with the Alzheimer's Association. 518",
+    "description": "This is a grouped bar chart showing the percentage of caregivers helping with specific activities of daily living in the U.S. in 2015. It compares two groups: caregivers of people with Alzheimer’s or other dementias (dark purple bars) and caregivers of other older people (light green bars).\n\nActivities listed on the x-axis: Getting in and out of beds and chairs (45% vs 43%), Getting dressed (38% vs 30%), Bathing or showering (34% vs 23%), Feeding (33% vs 20%), Getting to and from the toilet (32% vs 25%), Dealing with incontinence (32% vs 12%).\n\nThe main trend: Caregivers of people with Alzheimer’s or other dementias are more likely than caregivers of other older people to assist with most daily activities, except for dealing with incontinence (where the latter group is more involved). The highest percentage (45%) is for getting in and out of beds and chairs for dementia caregivers."
+  },
+  {
+    "id": "#/pictures/25",
+    "page": 41,
+    "section": "5.1.6 Health and economic impacts of Alzheimer's caregiving",
+    "caption": "Figure 12 Percentage of dementia caregivers who report high to very high stress due to caregiving. Created from data from the Alzheimer's Association. A10",
+    "description": "This is a vertical bar chart showing percentages of dementia caregivers reporting high to very high stress due to caregiving. The y-axis is labeled “Percentage” and ranges from 0 to 60. Two categories are shown on the x-axis: “Emotional stress of caregiving” and “Physical stress of caregiving.” The first bar, labeled “Emotional stress of caregiving,” reaches 59%. The second bar, labeled “Physical stress of caregiving,” reaches 38%. The chart’s title is “Figure 12 Percentage of dementia caregivers who report high to very high stress due to caregiving.” The data source is the Alzheimer’s Association, and the report is “2025 Alzheimer’s Disease Facts and Figures.” The main takeaway is that emotional stress from caregiving is more prevalent (59%) than physical stress (38%)."
+  },
+  {
+    "id": "#/pictures/27",
+    "page": 45,
+    "section": "5.1.7 Interventions designed to assist caregivers",
+    "caption": "Figure 13 Work-related changes among caregivers of people with Alzheimer's or other dementias who had been employed at any time since they began caregiving. Created from data from the National Alliance for Caregiving in partnership with the Alzheimer's Association. 518",
+    "description": "This is a grouped bar chart showing work-related changes among caregivers of people with Alzheimer’s or other dementias (dark purple bars) and caregivers of other people (light green bars). The chart displays 6 categories: “Went in late, left early or took time off,” “Went from full-time to part-time or cut back hours,” “Took a leave of absence,” “Gave up working entirely,” “Turned down a promotion,” “Received a warning about performance/attendance,” “Lost any benefits,” and “Retired early.”\n\nVisible percentages:  \n- “Went in late…”: 57% (Alzheimer’s caregivers), 47% (others)  \n- “Went from full…”: 18% (Alzheimer’s), 13% (others)  \n- “Took a leave…”: 16% (Alzheimer’s), 14% (others)  \n- “Gave up…”: 9% (Alzheimer’s), 5% (others)  \n- “Turned down…”: 8% (Alzheimer’s), 4% (others)  \n- “Received a warning…”: 7% (Alzheimer’s), 7% (others)  \n- “Lost any benefits”: 7% (Alzheimer’s), 2% (others)  \n- “Retired early”: 6% (Alzheimer’s), 4% (others)\n\nMain trend: Caregivers of people with Alzheimer’s are significantly more likely than others to experience work disruptions, especially early on (57% vs 47%). The chart is from the 2025 Alzheimer’s Disease Facts and Figures report."
+  },
+  {
+    "id": "#/pictures/28",
+    "page": 46,
+    "section": "5.1.7 Interventions designed to assist caregivers",
+    "caption": "Figure 14 Person-centered care delivery. Created from data from the Alzheimer's Association. 739",
+    "description": "This is a circular diagram showing “Person-centered care delivery” for individuals with dementia and their caregivers. It features a central dark purple circle labeled “Individuals with Dementia and Their Caregivers,” surrounded by eight segments in alternating gray, orange, and teal colors. Each segment contains a label: “Detection and Diagnosis,” “Assessment and Care Planning,” “Medical Management,” “Information, Education and Support,” “Dementia-Related Behaviors,” “Activities of Daily Living,” “Workforce,” “Supportive and Therapeutic Environment,” and “Transition and Coordination of Services.” No numbers, percentages, or years are visible. The main takeaway is that person-centered care involves a holistic, multi-faceted approach covering diagnosis, care planning, medical management, support, behavioral care, daily living, workforce needs, and service transitions. The chart visually organizes care components into a unified system centered on the individual and their caregivers."
+  },
+  {
+    "id": "#/pictures/29",
+    "page": 57,
+    "section": "7 USE AND COSTS OF HEALTH CARE, LONG-TERM CARE AND HOSPICE",
+    "caption": "Figure 15 Costs of care by payment source for Americans age 65 and older with Alzheimer's or other dementias, 2025. Data are in 2025 dollars. \"Other\" payment sources include private insurance, health maintenance organizations, other managed care organizations and uncompensated care. Created from data from the Lewin Model. A11",
+    "description": "This is a pie chart showing total care costs for Americans age 65+ with Alzheimer’s or other dementias in 2025, totaling $384 billion. Costs are broken down by payment source: Medicare ($174B, 45%), Medicaid ($72B, 19%), Out of pocket ($97B, 25%), and Other ($41B, 11%). “Other” includes private insurance, HMOs, managed care, and uncompensated care. The largest share is Medicare (45%), followed by out-of-pocket (25%), Medicaid (19%), and “Other” (11%). The main takeaway is that Medicare covers the most care costs, while out-of-pocket payments are the second-largest source. The chart is from the 2025 Alzheimer’s Disease Facts and Figures report, based on the Lewin Model."
+  },
+  {
+    "id": "#/pictures/30",
+    "page": 60,
+    "section": "7.2.1 Use of health care services",
+    "caption": "Figure 16 Emergency department visits for individuals with Alzheimer's disease, 2018 to 2022. Created from data from the National Hospital Ambulatory Medical Care Survey. 955,957-960",
+    "description": "This is a bar chart showing emergency department visits for individuals with Alzheimer’s disease, in thousands, from 2018 to 2022. The vertical axis is labeled “Visits (in Thousands)” with increments of 500, ranging from 0 to 3,000. The horizontal axis lists the years: 2018, 2019, 2020, 2021, and 2022. Each bar’s height corresponds to a specific year’s visit count: 2018 (1,788), 2019 (1,924), 2020 (2,006), 2021 (1,779), and 2022 (2,851). The chart shows a general upward trend, peaking in 2022, with a dip in 2021. The main takeaway is that emergency department visits for Alzheimer’s disease increased significantly from 2020 to 2022, despite a slight decrease in 2021."
+  },
+  {
+    "id": "#/pictures/31",
+    "page": 60,
+    "section": "7.2.1 Use of health care services",
+    "caption": "",
+    "description": "This is a vertical bar chart showing the percentage of total visits from 2018 to 2022. Each bar represents a year, with the percentage value labeled on top. The chart’s y-axis ranges from 0 to 2.0 in 0.5 increments, labeled “Percentage of Total Visits.” The x-axis displays the years: 2018, 2019, 2020, 2021, and 2022. The specific percentages are: 2018 = 1.4%, 2019 = 1.3%, 2020 = 1.5%, 2021 = 1.3%, 2022 = 1.8%. The main trend is a fluctuation with a peak in 2022 (1.8%) and a dip in 2019 and 2021 (1.3%), with 2020 being the highest at 1.5%. The data shows no consistent upward or downward trend, but 2022’s value is the highest among the five years."
+  },
+  {
+    "id": "#/pictures/35",
+    "page": 71,
+    "section": "7.5.1 Preventable hospitalizations and emergency department care",
+    "caption": "Figure 17 Place of death due to Alzheimer's disease, 2000 to 2022. Created from data from the National Center for Health Statistics. 1033",
+    "description": "This is a stacked bar chart showing the place of death for Alzheimer’s disease cases from 2000 to 2022 (years 00–22). Each bar represents a year, with segments indicating percentages for five categories: Nursing home/long-term care (purple), Decedent’s home (teal), Hospice facility (orange), Medical facility (grey), Other (light grey), and Place of death not recorded (black). \n\nThe chart shows that nursing home/long-term care is the dominant place of death for most years, consistently above 60%. Decedent’s home is the second most common, followed by medical facilities. The “Other” and “not recorded” categories are minor. \n\nMain trend: Nursing home/long-term care remains the most common place of death throughout the 22-year period, with slight fluctuations. The “not recorded” category increases slightly in later years (e.g., 2022), while “Other” and “Hospice” remain small. No exact percentages are visible, only relative proportions."
+  },
+  {
+    "id": "#/pictures/36",
+    "page": 72,
+    "section": "7.5.1 Preventable hospitalizations and emergency department care",
+    "caption": "Figure 18 Number of hospital stays per 1,000 Medicare beneficiaries age 65 and older with specified coexisting medical conditions, with and without Alzheimer's or other dementias, 2019. Created from unpublished data from the National 100% Sample Medicare Fee-for-Service Beneficiaries for 2019. 485,A13",
+    "description": "This is a grouped bar chart showing hospital stays per 1,000 Medicare beneficiaries aged 65+ in 2019, split by whether they have Alzheimer’s or other dementias (dark purple) or not (light green). It compares 8 conditions: Chronic obstructive pulmonary disease, Congestive heart failure, Stroke, Chronic kidney disease, Coronary artery disease, Diabetes, and Cancer.\n\nNumbers on bars:  \n- COPD: 816 (with dementia), 606 (without)  \n- Congestive heart failure: 774 (with), 668 (without)  \n- Stroke: 722 (with), 536 (without)  \n- Chronic kidney disease: 706 (with), 478 (without)  \n- Coronary artery disease: 682 (with), 436 (without)  \n- Diabetes: 666 (with), 368 (without)  \n- Cancer: 666 (with), 366 (without)  \n\nMain trend: People with Alzheimer’s or other dementias have significantly more hospital stays than those without, across all conditions shown. The gap is largest for COPD and smallest for cancer."
+  },
+  {
+    "id": "#/pictures/37",
+    "page": 78,
+    "section": "Strong preference for diagnosis before noticeable symptoms or when symptoms are minor",
+    "caption": "Figure 19 Worry about developing Alzheimer's disease (left panel); Knowledge of Alzheimer's disease and related conditions (right panel).",
+    "description": "This is a two-panel figure. Left panel: a bar chart showing worry levels about developing Alzheimer’s disease (0–50% scale), with categories: “No worry at all” (16%), “A little worry” (46%), “A moderate amount of worry” (25%), “A lot of worry” (12%). Right panel: a stacked bar chart showing knowledge levels across four dementia types (Alzheimer’s disease, Mild cognitive impairment (MCI), Frontotemporal dementia (FTD), Vascular dementia), with knowledge categories: “Nothing at all” (gray), “Not very much” (orange), “Some” (teal), “A lot” (purple). Percentages vary per category (e.g., Alzheimer’s: 4% nothing at all, 26% not very much, 55% some, 16% a lot). Main takeaway: Most people are not worried about Alzheimer’s (16% no worry, 46% little worry), and knowledge of dementia varies by type, with Alzheimer’s showing highest “some” knowledge (55%) and lowest “nothing at all” (4%)."
+  },
+  {
+    "id": "#/pictures/38",
+    "page": 78,
+    "section": "Strong preference for diagnosis before noticeable symptoms or when symptoms are minor",
+    "caption": "Figure 20 Perceived importance of early Alzheimer's disease diagnosis.",
+    "description": "This is a bar chart showing perceived importance of early Alzheimer’s disease diagnosis, from the 2025 report. It displays percentages across four categories: “Not at all important,” “Not very important,” “Somewhat important,” and “Very important.” \n\n- “Not at all important”: <1% (gray bar)\n- “Not very important”: 1% (orange bar)\n- “Somewhat important”: 20% (teal bar)\n- “Very important”: 79% (purple bar)\n\nThe chart also labels the top two categories with percentages: 99% Important (for “Very important”) and 1% Not Important (for “Not at all important” and “Not very important” combined).\n\nMain trend: Most respondents (79%) believe early diagnosis is very important. Only 1% think it’s not very important or not at all important. The chart shows a strong consensus that early diagnosis is crucial."
+  },
+  {
+    "id": "#/pictures/40",
+    "page": 79,
+    "section": "The public values cognitive assessments and is aware of diagnostic tests but lacks biomarker test knowledge",
+    "caption": "Figure 21 Stage at which U.S. adults age 45+ would want to know if they had Alzheimer's disease.",
+    "description": "This is a bar chart showing the stage at which U.S. adults age 45+ would want to know if they had Alzheimer’s disease. The chart displays percentages across six categories, with a total of 79% reporting they would want to know at “Minor Symptoms or Earlier.” \n\nThe categories and their percentages are:\n- Before experiencing any noticeable symptoms: 50%\n- When there are minor symptoms that do not yet interfere with daily activities: 29%\n- When there are mild symptoms and daily activities become more challenging: 11%\n- When there are moderate symptoms and some care assistance may be needed: 3%\n- When there are severe symptoms and continual care is needed: 2%\n- Never — I prefer not to know that I have Alzheimer’s: 5%\n\nThe main trend is that the vast majority (79%) would prefer to know about Alzheimer’s disease at the earliest stages — before symptoms appear or when symptoms are minor — indicating a strong desire for early awareness and intervention."
+  },
+  {
+    "id": "#/pictures/41",
+    "page": 79,
+    "section": "The public values cognitive assessments and is aware of diagnostic tests but lacks biomarker test knowledge",
+    "caption": "Figure 22 Perceived importance of preventive health care services or screenings.",
+    "description": "This is a stacked bar chart showing perceived importance of preventive health services, categorized by importance level: “Not at all important” (gray), “Not too important” (orange), “Somewhat important” (teal), and “Very important” (purple). Seven services are listed: Cancer screening, Blood pressure screening, Diabetes screening, Hearing/visual screening, Cholesterol screening, Cognitive screening, and Vaccination (flu, shingles, etc.).\n\nPercentages for each category per service:\n- Cancer screening: 84% Very important, 14% Somewhat important, 1% Not too important, 1% Not at all important.\n- Blood pressure: 78% Very important, 20% Somewhat important, 1% Not too important, 1% Not at all important.\n- Diabetes: 73% Very important, 23% Somewhat important, 2% Not too important, 1% Not at all important.\n- Hearing/visual: 65% Very important, 33% Somewhat important, 2% Not too important, <1% Not at all important.\n- Cholesterol: 65% Very important, 29% Somewhat important, 5% Not too important, 2% Not at all important.\n- Cognitive: 59% Very important, 36% Somewhat important, 5% Not too important, 1% Not at all important.\n- Vaccination: 57% Very important, 28% Somewhat important, 10% Not too important, 5% Not at all important.\n\nMain trend: Most respondents view cancer screening as most important (84%), while vaccination is least important among the listed services (57% Very important)."
+  },
+  {
+    "id": "#/pictures/43",
+    "page": 80,
+    "section": "The public values cognitive assessments and is aware of diagnostic tests but lacks biomarker test knowledge",
+    "caption": "Figure 23 Interest in presymptomatic Alzheimer's disease testing (left panel); Interest in postsymptomatic Alzheimer's disease testing (middle panel); Who would initiate Alzheimer's disease testing (right panel).",
+    "description": "This figure contains three charts: two bar charts and one pie chart. The left panel shows interest in presymptomatic Alzheimer’s testing, with 9% “No” and 91% “Yes” overall. Among “Definitely no,” 2% chose “Definitely no” and 7% chose “Probably no.” “Probably yes” is 39%, and “Definitely yes” is 52%. The middle panel shows postsymptomatic testing interest: 5% “No,” 95% “Yes.” “Definitely no” is 2%, “Probably no” is 3%, “Probably yes” is 37%, “Definitely yes” is 58%. The right pie chart shows who would initiate testing: 20% “Would wait for doctor to suggest,” 80% “Would ask for test.” The main trend: most respondents (91% presymptomatic, 95% postsymptomatic) are interested in testing, with a strong preference to initiate testing themselves (80% vs. 20%)."
+  },
+  {
+    "id": "#/pictures/44",
+    "page": 81,
+    "section": "Preparedness tops benefits, while loss of insurance coverage is noted as a risk of testing",
+    "caption": "Figure 24 Reasons for wanting a simple test for Alzheimer's (top panel); Concerns about Alzheimer's testing (bottom panel).",
+    "description": "This is a two-panel bar chart from the 2025 Alzheimer’s Disease Facts and Figures report. The top panel shows reasons for wanting a simple Alzheimer’s test, with percentages: 83% for earlier treatment/care, 76% for preserving function, 68% for planning future, 67% for understanding what’s happening, 58% for seeking support/education, 55% for ruling out other causes, 53% for clinical trials/research, 48% for assembling care teams, and 3% for other reasons. The bottom panel lists concerns about testing, including: 44% for insurance not covering care, 41% for test accuracy, 40% for losing confidence in daily activities, 39% for cost, 38% for being prohibited from activities, 33% for starting to feel worried or family worried, 23% for lack of specialist access, 20% for lack of post-testing care, 17% for medical record issues, 14% for limited treatment options, 13% for no cure, 13% for family stigma, 10% for community stigma, and 17% for no concerns. The main takeaway: Most people want a simple test for early detection and planning, while major concerns revolve around cost, insurance coverage, and test accuracy."
+  },
+  {
+    "id": "#/pictures/45",
+    "page": 82,
+    "section": "Preparedness tops benefits, while loss of insurance coverage is noted as a risk of testing",
+    "caption": "Figure 25 Whether anti-amyloid treatment potential changes preference for earlier diagnosis (left panel); Interest in options for managing and treating Alzheimer's disease (right panel).",
+    "description": "This figure contains two charts. The left is a pie chart showing preference for earlier diagnosis: 73% “Yes,” 27% “No.” The right is a stacked bar chart showing interest in Alzheimer’s management options, split into five categories: “Medications that lessen symptoms,” “Medications that slow progression,” “Education and support for lifestyle changes,” “Counseling and psychotherapy,” and “Community resources, including support groups.” Each bar shows percentages for “Definitely no,” “Probably no,” “Probably yes,” “Definitely yes.” \n\nKey percentages: \n- Medications that lessen symptoms: 4% definitely no, 1% probably no, 47% probably yes, 47% definitely yes (total 94% “yes”).\n- Medications that slow progression: 6% definitely no, 2% probably no, 48% probably yes, 44% definitely yes (total 92% “yes”).\n- Education/support: 8% definitely no, 2% probably no, 47% probably yes, 43% definitely yes (total 90% “yes”).\n- Counseling/psychotherapy: 22% definitely no, 2% probably no, 48% probably yes, 27% definitely yes (total 75% “yes”).\n- Community resources: 26% definitely no, 4% probably no, 45% probably yes, 26% definitely yes (total 71% “yes”).\n\nMain trend: Most respondents show interest in managing Alzheimer’s, with highest “yes” rates for education/support (75%) and community resources (71%)."
+  },
+  {
+    "id": "#/pictures/47",
+    "page": 83,
+    "section": "Interest in treatment to slow Alzheimer's progression is not diminished by barriers to access or potential risks associated with medication",
+    "caption": "",
+    "description": "This figure contains two charts: a pie chart and a horizontal bar chart. The pie chart shows that 74% of respondents say “No change” (orange) and 26% say “Less likely to want” (purple). The bar chart lists reasons why people are less likely to want to engage in a behavior (likely related to Alzheimer’s care), with percentages: 60% for “Concerns about cost or lack of insurance coverage,” 52% for “Concerns about experiencing side effects later at home,” 36% for “It might require too much of a time commitment,” 24% for “Limited availability of health care facilities in my community,” 20% for “It might not fit my schedule,” 14% for “Lack of reliable transportation,” and 9% for “Other concerns.” The main trend is that a majority (74%) show no change in intent, while the top concern is cost/insurance (60%)."
+  },
+  {
+    "id": "#/pictures/48",
+    "page": 83,
+    "section": "Interest in treatment to slow Alzheimer's progression is not diminished by barriers to access or potential risks associated with medication",
+    "caption": "Figure 26 Impact of monthly outpatient care on interest in anti-amyloid treatment (top left panel); Reasons for less interest in anti-amyloid treatment requiring monthly outpatient care (top right panel); Acceptable levels of risk for treatments that slow the progression of Alzheimer's disease (bottom panel).",
+    "description": "This is a bar chart showing acceptable levels of risk for Alzheimer’s disease treatments that slow progression. It displays five categories: “I would accept no risk,” “I would accept a low amount of risk,” “I would accept a moderate amount of risk,” “I would accept a high amount of risk,” and “Not sure.” \n\nPercentages:  \n- “I would accept no risk” = 3%  \n- “I would accept a low amount of risk” = 27%  \n- “I would accept a moderate amount of risk” = 36%  \n- “I would accept a high amount of risk” = 8%  \n- “I would accept a very high amount of risk” = 14%  \n- “Not sure” = 13%  \n\nThe chart is split into two sections: “Low or No Risk” (30% total: 3% + 27%) and “Moderate, High or Very High Risk” (58% total: 36% + 8% + 14%).  \n\nMain trend: Most respondents (58%) are willing to accept moderate to very high risk for treatment, while only 30% accept low or no risk. The highest percentage (36%) accepts moderate risk."
+  },
+  {
+    "id": "#/pictures/49",
+    "page": 88,
+    "section": "8.15 Implementing public health efforts to promote early detection and diagnosis",
+    "caption": "Figure 27 Successful AIM insurance coverage legislation efforts (as of January 2025; AIM = Alzheimer's Impact Movement).",
+    "description": "This is a U.S. map showing Alzheimer’s insurance coverage legislation as of January 2025, from the “2025 Alzheimer’s Disease Facts and Figures” report. It uses color coding: dark purple = “Enacted legislation,” medium purple = “Enacted with some coverage,” and light teal = “States without coverage requirements.” No specific numbers or percentages are shown; only categories are labeled. The main trend is that most states (dark purple) have enacted full legislation, while a few (medium purple) have partial coverage, and many (light teal) have no coverage requirements. The map does not display any quantitative data like counts or percentages, only qualitative legislative status by state. The caption clarifies the data is current as of January 2025 and refers to AIM (Alzheimer’s Impact Movement) efforts."
+  }
+]

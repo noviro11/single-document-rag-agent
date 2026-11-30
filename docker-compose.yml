@@ -1,0 +1,84 @@
+# docker-compose.yml — the three databases (Phase 1).
+# Our own app code (backend/frontend) gets added here in Phase 6.
+# Model servers (Ollama, vllm-metal, embed service) are NOT here: Docker on macOS
+# can't use the Metal GPU, so they run natively.
+#
+# Usage:  docker compose up -d      (start in background)
+#         docker compose ps         (see status)
+#         docker compose down       (stop; data survives in the named volumes)
+#         docker compose down -v    (stop AND wipe data)
+
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      # These three create the DB/user on first start. They must match DATABASE_URL in .env
+      POSTGRES_USER: rag
+      POSTGRES_PASSWORD: rag
+      POSTGRES_DB: rag
+    ports:
+      - "5432:5432"            # "host:container" — lets native code reach it at localhost:5432
+    volumes:
+      - pgdata:/var/lib/postgresql/data   # named volume = data persists across restarts
+
+  redis:
+    image: redis:7
+    ports:
+      - "6379:6379"
+
+  opensearch:
+    image: opensearchproject/opensearch:2.19.1   # >= 2.10 needed for the hybrid query
+    environment:
+      discovery.type: single-node                 # one node, no cluster discovery
+      DISABLE_SECURITY_PLUGIN: "true"             # plain http, no auth (dev only)
+      DISABLE_INSTALL_DEMO_CONFIG: "true"         # skip demo TLS certs
+      OPENSEARCH_INITIAL_ADMIN_PASSWORD: "Rag-dev-Passw0rd!"  # required by recent images even with security off
+      OPENSEARCH_JAVA_OPTS: "-Xms1g -Xmx1g"       # cap the JVM heap at 1 GB (memory budget)
+    ulimits:
+      memlock: { soft: -1, hard: -1 }             # recommended by OpenSearch docs
+      nofile: { soft: 65536, hard: 65536 }
+    ports:
+      - "9200:9200"
+    volumes:
+      - osdata:/usr/share/opensearch/data
+
+  # ---------------- Our app (Phase 6). Behind the "app" profile, so plain `docker compose up -d`
+  # ---------------- still starts only the databases (native development keeps working).
+  # Start everything:  docker compose --profile app up -d --build
+  # Then open http://localhost:3000  (and `ngrok http 3000` for the public URL).
+  backend:
+    profiles: ["app"]
+    build:
+      context: .                      # project root, so the Dockerfile can COPY backend/
+      dockerfile: backend/Dockerfile
+    environment:
+      # Inside the Docker network, databases are reached by SERVICE NAME, not localhost.
+      OPENSEARCH_URL: http://opensearch:9200
+      OPENSEARCH_INDEX: paper_chunks
+      REDIS_URL: redis://redis:6379/0
+      DATABASE_URL: postgresql://rag:rag@postgres:5432/rag
+      # Model servers run natively on the Mac (Metal GPU); host.docker.internal = "the Mac".
+      OLLAMA_BASE_URL: http://host.docker.internal:11434/v1
+      EMBED_URL: http://host.docker.internal:8001
+      LLM_MODEL: nemotron-rag
+      LLM_THINKING: "false"
+      SEARCH_TOP_K: "5"
+      RERANK: "true"
+      CORS_ORIGINS: http://localhost:3000
+    ports:
+      - "8081:8080"                   # 8081 on the Mac (8080 may be used by the native backend)
+    depends_on: [postgres, redis, opensearch]  # start those first
+
+  frontend:
+    profiles: ["app"]
+    build: ./frontend                 # uses frontend/Dockerfile
+    environment:
+      BACKEND_URL: http://backend:8080   # Vite's /api proxy target inside the Docker network
+    ports:
+      - "3000:5173"                   # 3000 on the Mac (5173 may be used by native `npm run dev`)
+    depends_on: [backend]
+
+# Named volumes: Docker manages where these live; `down -v` deletes them.
+volumes:
+  pgdata:
+  osdata:

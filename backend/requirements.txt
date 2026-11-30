@@ -1,0 +1,15 @@
+# Pinned backend dependencies — used ONLY by backend/Dockerfile.
+# (Native development uses the root pyproject.toml / uv.lock, which also has the heavy
+#  ingestion + embedding packages: torch, docling, sentence-transformers. The backend
+#  container doesn't need any of those: it calls the embed service over HTTP.)
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+pydantic==2.14.4
+pydantic-ai-slim[openai]==2.77.0
+openai==3.60.0
+redis==8.2.0
+psycopg[binary,pool]==3.3.9
+psycopg-pool==3.3.3
+opensearch-py==3.2.0
+httpx==0.29.0
+python-dotenv==1.2.4
