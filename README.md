@@ -6,7 +6,6 @@ DOI [10.1002/alz.70235](https://doi.org/10.1002/alz.70235), 119 pages).
 
 - **Chat** (`/`): multi-turn conversation in English or Spanish. Every answer comes only from the report and cites the section and page, with the source passages shown below it.
 - **Admin** (`/admin`): token usage, latency and every question/answer, read from PostgreSQL.
-- **Public demo:** https://crawlers-hamburger-echo.ngrok-free.dev (online only while the tunnel runs; ngrok's free tier shows a one-time "Visit Site" page).
 
 | Chat (text + chart sources) | Multi-turn, Spanish follow-up, table source |
 |---|---|
