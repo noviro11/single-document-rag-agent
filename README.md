@@ -45,6 +45,8 @@ flowchart LR
 (Ollama, the embed/rerank service, vLLM). **Docker Compose** runs PostgreSQL, Redis and OpenSearch,
 plus the backend and frontend containers, which reach the native models through `host.docker.internal`.
 
+Full write-up (ingestion, query flow, design decisions): [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+
 ### What happens on each question
 1. The backend loads this session's history from **Redis** (only earlier questions and answers, so the 8K context never overflows).
 2. **Retrieval runs before the LLM, every turn.** A 4B model tends to skip tool calls on follow-ups and answer from memory, so the backend always searches first:
