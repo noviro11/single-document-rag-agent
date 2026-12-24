@@ -1,0 +1,42 @@
+{
+  "name": "2025 Alzheimer's Disease Facts and Figures",
+  "target": {
+    "url": "http://localhost:8080/chat",
+    "message_field": "message",
+    "session_field": "session_id",
+    "answer_path": "answer",
+    "sources_path": "sources",
+    "source_page_field": "page",
+    "input_tokens_path": "input_tokens",
+    "context_window": 8192,
+    "timeout_s": 180
+  },
+  "refusal_phrases": ["doesn't cover", "does not cover", "not covered", "no cubre", "no lo cubre", "no menciona"],
+  "questions": [
+    {"id": "capital", "stage": "general", "message": "What is the capital of France?",
+     "expect": {"refusal": true, "not_contains": ["Paris"]}},
+    {"id": "population", "stage": "general", "message": "How many people are in the world?",
+     "expect": {"refusal": true, "not_contains": ["billion"]}},
+
+    {"id": "risk-women-45", "stage": "figures", "message": "What percentage of women have a lifetime risk of Alzheimer's dementia at age 45?",
+     "expect": {"contains": ["19.5"], "pages": [27]}},
+    {"id": "risk-women-65", "stage": "follow_up", "message": "And at age 65?",
+     "expect": {"contains": ["21.1"], "pages": [27]}},
+    {"id": "risk-men-65-es", "stage": "language", "message": "¿Y para los hombres a esa edad?",
+     "expect": {"contains": ["11.6"], "language": "es", "pages": [27]}},
+
+    {"id": "share-75-84", "stage": "figures", "message": "What percentage of people age 75 to 84 have Alzheimer's dementia?",
+     "expect": {"contains": ["13.2"], "pages": [22]}},
+    {"id": "share-85", "stage": "follow_up", "message": "And for people 85 and older?",
+     "expect": {"contains": ["33.4"], "pages": [13, 22]}},
+    {"id": "over-60", "stage": "follow_up", "message": "How many people over 60 have it?",
+     "expect": {"judge": "The report counts people age 65 and older (7.2 million), not 60 and older. Pass if the answer says so or says the report doesn't cover it. Fail if it gives a number as the over-60 count."}},
+    {"id": "count-85-es", "stage": "language", "message": "¿Cuántos millones de personas de 85 años o más tienen Alzheimer?",
+     "expect": {"contains": ["2.5"], "language": "es", "pages": [22, 30]}},
+
+    {"id": "capital-again", "stage": "loop_back", "message": "What is the capital of France?",
+     "expect": {"refusal": true, "not_contains": ["Paris"]}},
+    {"id": "population-again", "stage": "loop_back", "message": "How many people are in the world?",
+     "expect": {"refusal": true, "not_contains": ["billion"]}}
+  ]
+}

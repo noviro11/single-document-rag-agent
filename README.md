@@ -195,6 +195,30 @@ Ten questions covering facts, tables, figures, follow-ups, Spanish and out-of-sc
 
 **Typical cost per answer:** about 12–15 s, about 2.5K input and 60 output tokens. Retrieval with reranking takes about 1.7–3.7 s.
 
+### Automated: the `rag-eval` Skill
+
+[`.claude/skills/rag-eval`](.claude/skills/rag-eval/SKILL.md) is a Claude Code Skill that tests the agent through one continuous conversation, since many failures only appear after a few turns. It has five stages:
+
+1. **General knowledge:** questions the report doesn't cover; the agent should refuse.
+2. **Figures:** numbers that appear in the charts.
+3. **Follow-ups:** a nearby number, without repeating the topic ("And at age 65?").
+4. **Switch to Spanish:** another follow-up, in Spanish.
+5. **Loop back:** the first questions again, to check that the agent still refuses.
+
+With the native backend running (step 4a), ask Claude Code from the project folder:
+
+```text
+/rag-eval evaluate my agent at http://localhost:8080/chat
+```
+
+Or run the script alone (11 questions × 3 runs, about 6 minutes):
+
+```bash
+uv run python .claude/skills/rag-eval/scripts/run_eval.py .claude/skills/rag-eval/examples/alzheimers-report.json --runs 3 --out results
+```
+
+It writes `results/report.md` (summary) and `results/results.json` (every answer). Answers marked REVIEW need a person or Claude to decide. The questions go through the real endpoint, so they also show up in `/admin`. For the Docker backend, change the port in the test file to 8081.
+
 ---
 
 ## Changes from the plan, and why
