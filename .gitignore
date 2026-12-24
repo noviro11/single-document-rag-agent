@@ -6,5 +6,9 @@ node_modules/
 dist/
 .DS_Store
 backups/
-.claude/
+.claude/*
+!.claude/skills/
+.claude/skills/*
+!.claude/skills/rag-eval/
+results/
 logs/
